@@ -153,7 +153,7 @@ final class App: NSObject, NSApplicationDelegate {
         if e?.type == .rightMouseUp || e?.modifierFlags.contains(.control) == true || e?.modifierFlags.contains(.option) == true {
             showMenu()
         } else {
-            active ? stop() : start(minutes: nil)
+            active ? stop() : start(minutes: 120)
         }
     }
 
